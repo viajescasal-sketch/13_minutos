@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>13 Minutos | Libros, hábitos y herramientas para transformar tu vida</title>
+  <meta name="description" content="Descubre libros de desarrollo personal, herramientas de productividad, agendas, diarios y recursos para construir hábitos, fortalecer tu disciplina y mejorar tu mentalidad.">
+  <meta name="keywords" content="libros de desarrollo personal, hábitos, motivación personal, productividad, crecimiento personal, mejores libros de superación, agenda de productividad, diario de hábitos">
+  <meta name="author" content="13 Minutos">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080A0F">
+
+  <link rel="canonical" href="https://TU-USUARIO.github.io/13minutos/">
+
+  <meta property="og:title" content="13 Minutos | Recursos para convertirte en tu mejor versión">
+  <meta property="og:description" content="Libros, herramientas y recursos para mejorar tus hábitos, disciplina, mentalidad y productividad.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://TU-USUARIO.github.io/13minutos/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=1200&q=85">
+
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --black: #080A0F;
+      --black-soft: #0F131B;
+      --graphite: #171C26;
+      --graphite-light: #222938;
+      --gold: #D6A84B;
+      --gold-bright: #F0C766;
+      --red: #9F1D2D;
+      --red-bright: #D52D42;
+      --white: #F7F7F2;
+      --muted: #A7ADB9;
+      --line: rgba(255,255,255,.10);
+      --green: #45C486;
+      --shadow: 0 24px 70px rgba(0,0,0,.40);
+      --radius: 24px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", Arial, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.65;
+    }
+
+    img { display: block; width: 100%; max-width: 100%; }
+    a { color: inherit; }
+
+    .container {
+      width: min(1160px, calc(100% - 36px));
+      margin-inline: auto;
+    }
+
+    .topbar {
+      padding: 9px 15px;
+      text-align: center;
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .04em;
+      background: var(--gold);
+      color: #111;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(8,10,15,.90);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      font-family: "Oswald", sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #111;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      box-shadow: 0 0 28px rgba(214,168,75,.25);
+      font-family: "Oswald", sans-serif;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: .92rem;
+    }
+
+    .nav-links a:hover { color: var(--gold-bright); }
+
+    .button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 900;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .button:hover { transform: translateY(-2px); }
+
+    .button-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #15110A;
+      box-shadow: 0 13px 34px rgba(214,168,75,.23);
+    }
+
+    .button-red {
+      background: linear-gradient(135deg, var(--red-bright), var(--red));
+      color: white;
+      box-shadow: 0 13px 34px rgba(213,45,66,.22);
+    }
+
+    .button-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold-bright);
+      background: transparent;
+    }
+
+    .hero {
+      min-height: 730px;
+      display: grid;
+      align-items: center;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(8,10,15,.98) 0%, rgba(8,10,15,.91) 47%, rgba(8,10,15,.22) 82%),
+        url("https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=1900&q=88") center/cover;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(circle at 67% 42%, rgba(214,168,75,.16), transparent 30%);
+    }
+
+    .hero-content {
+      max-width: 750px;
+      padding: 105px 0 120px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid rgba(214,168,75,.45);
+      color: var(--gold-bright);
+      background: rgba(214,168,75,.08);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .76rem;
+      font-weight: 900;
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+      font-family: "Oswald", sans-serif;
+      text-transform: uppercase;
+      line-height: 1.05;
+    }
+
+    h1 {
+      margin: 24px 0 20px;
+      font-size: clamp(3.5rem, 8vw, 7rem);
+      letter-spacing: -.03em;
+    }
+
+    h1 span { color: var(--gold-bright); }
+
+    .hero p {
+      max-width: 650px;
+      color: #D3D7DF;
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .proof {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-top: 34px;
+      color: var(--muted);
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    .proof span::before {
+      content: "✓";
+      color: var(--gold-bright);
+      margin-right: 8px;
+    }
+
+    section { padding: 92px 0; }
+
+    .section-head {
+      max-width: 760px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .section-kicker {
+      color: var(--gold-bright);
+      font-size: .75rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: .15em;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2.3rem, 5vw, 4.2rem);
+      margin-bottom: 16px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 1.03rem;
+    }
+
+    .pillars {
+      margin-top: -55px;
+      position: relative;
+      z-index: 5;
+      padding: 0;
+    }
+
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: var(--black-soft);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .pillar {
+      padding: 34px;
+      min-height: 190px;
+    }
+
+    .pillar + .pillar { border-left: 1px solid var(--line); }
+
+    .pillar-number {
+      font-family: "Oswald", sans-serif;
+      color: var(--gold-bright);
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .pillar h3 { margin-bottom: 9px; font-size: 1.25rem; }
+    .pillar p { color: var(--muted); margin: 0; font-size: .92rem; }
+
+    .products {
+      background:
+        radial-gradient(circle at top left, rgba(159,29,45,.13), transparent 30%),
+        var(--black-soft);
+    }
+
+    .filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--line);
+      background: var(--graphite);
+      color: var(--muted);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      color: #111;
+      background: var(--gold-bright);
+      border-color: var(--gold-bright);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .product-card {
+      background: linear-gradient(180deg, var(--graphite), var(--black-soft));
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 18px 45px rgba(0,0,0,.30);
+      transition: transform .25s ease, border-color .25s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(214,168,75,.45);
+    }
+
+    .product-image {
+      position: relative;
+      aspect-ratio: 4/3;
+      background: #111722;
+      overflow: hidden;
+    }
+
+    .product-image img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform .5s ease;
+    }
+
+    .product-card:hover .product-image img { transform: scale(1.05); }
+
+    .badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 7px 10px;
+      border-radius: 5px;
+      color: #111;
+      background: var(--gold-bright);
+      font-size: .72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .product-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-category {
+      color: var(--gold-bright);
+      font-size: .7rem;
+      font-weight: 900;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+
+    .product-body h3 {
+      margin: 8px 0 10px;
+      font-size: 1.35rem;
+    }
+
+    .product-body p {
+      color: var(--muted);
+      font-size: .92rem;
+      margin: 0 0 15px;
+    }
+
+    .features {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+      color: #D9DDE4;
+      font-size: .87rem;
+    }
+
+    .features li { margin: 7px 0; }
+
+    .features li::before {
+      content: "•";
+      color: var(--gold-bright);
+      margin-right: 9px;
+    }
+
+    .product-body .button {
+      width: 100%;
+      margin-top: auto;
+    }
+
+    .affiliate-note {
+      max-width: 820px;
+      margin: 30px auto 0;
+      text-align: center;
+      color: #7E8591;
+      font-size: .8rem;
+    }
+
+    .manifesto {
+      background:
+        linear-gradient(115deg, rgba(8,10,15,.97), rgba(15,19,27,.90)),
+        url("https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1800&q=85") center/cover;
+    }
+
+    .manifesto-layout {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .manifesto-box {
+      border-left: 4px solid var(--gold);
+      padding-left: 28px;
+    }
+
+    .manifesto-box h2 {
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      margin-bottom: 18px;
+    }
+
+    .manifesto-box p {
+      color: #C8CDD5;
+      font-size: 1.06rem;
+    }
+
+    .quote {
+      font-family: "Oswald", sans-serif;
+      font-size: clamp(2rem, 4vw, 3.8rem);
+      line-height: 1.12;
+      color: var(--gold-bright);
+      text-transform: uppercase;
+    }
+
+    .challenge {
+      background: var(--red);
+    }
+
+    .challenge-box {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 40px;
+      align-items: center;
+      padding: 48px;
+      border: 1px solid rgba(255,255,255,.20);
+      background: rgba(8,10,15,.28);
+      border-radius: var(--radius);
+    }
+
+    .challenge h2 {
+      font-size: clamp(2.3rem, 4vw, 3.8rem);
+      margin-bottom: 14px;
+    }
+
+    .challenge p {
+      color: rgba(255,255,255,.82);
+      margin: 0;
+    }
+
+    .email-form {
+      display: flex;
+      gap: 10px;
+    }
+
+    .email-form input {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid rgba(255,255,255,.18);
+      background: rgba(8,10,15,.52);
+      color: white;
+      padding: 15px 17px;
+      border-radius: 7px;
+      font: inherit;
+      outline: none;
+    }
+
+    .email-form input:focus { border-color: var(--gold-bright); }
+
+    .form-message {
+      margin-top: 10px;
+      min-height: 23px;
+      font-weight: 800;
+      color: var(--gold-bright);
+    }
+
+    .faq-grid {
+      max-width: 850px;
+      margin: auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    details {
+      border: 1px solid var(--line);
+      background: var(--black-soft);
+      border-radius: 12px;
+      padding: 0 20px;
+    }
+
+    summary {
+      cursor: pointer;
+      padding: 19px 0;
+      font-weight: 900;
+    }
+
+    details p {
+      margin: 0;
+      padding: 0 0 20px;
+      color: var(--muted);
+    }
+
+    .final-cta { padding-top: 20px; padding-bottom: 95px; }
+
+    .cta-box {
+      padding: 60px 30px;
+      text-align: center;
+      border: 1px solid rgba(214,168,75,.30);
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at center, rgba(214,168,75,.11), transparent 44%),
+        var(--graphite);
+    }
+
+    .cta-box h2 {
+      font-size: clamp(2.5rem, 5vw, 4.3rem);
+      margin-bottom: 15px;
+    }
+
+    .cta-box p {
+      max-width: 650px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+    }
+
+    footer {
+      background: #05070A;
+      border-top: 1px solid var(--line);
+      padding: 52px 0 24px;
+      color: var(--muted);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr .7fr .7fr;
+      gap: 40px;
+      padding-bottom: 35px;
+    }
+
+    footer .brand { color: var(--white); margin-bottom: 14px; }
+
+    footer h3 {
+      color: white;
+      font-size: 1rem;
+      margin-bottom: 14px;
+    }
+
+    footer a {
+      display: block;
+      text-decoration: none;
+      margin: 8px 0;
+    }
+
+    footer a:hover { color: var(--gold-bright); }
+
+    .copyright {
+      border-top: 1px solid var(--line);
+      padding-top: 20px;
+      text-align: center;
+      font-size: .8rem;
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 960px) {
+      .nav-links a:not(.button) { display: none; }
+      .product-grid { grid-template-columns: repeat(2, 1fr); }
+      .manifesto-layout, .challenge-box { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid > div:first-child { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 720px) {
+      .nav .button { display: none; }
+      .hero { min-height: 680px; background-position: 66% center; }
+      .hero-content { padding: 80px 0 110px; }
+      .hero-actions .button { width: 100%; }
+      .pillar-grid { grid-template-columns: 1fr; }
+      .pillar + .pillar {
+        border-left: 0;
+        border-top: 1px solid var(--line);
+      }
+      .product-grid { grid-template-columns: 1fr; }
+      .challenge-box { padding: 30px 22px; }
+      .email-form { flex-direction: column; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-grid > div:first-child { grid-column: auto; }
+      section { padding: 72px 0; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Recursos recomendados por 13 Minutos",
+    "description": "Libros y herramientas para crecimiento personal, hábitos y productividad.",
+    "numberOfItems": 9
+  }
+  </script>
+</head>
+
+<body>
+  <div class="topbar">13 minutos al día pueden cambiar el rumbo de tu vida.</div>
+
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark">13</span>
+        <span>13 Minutos</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#recursos">Recursos</a>
+        <a href="#manifiesto">Manifiesto</a>
+        <a href="#reto">Reto 13 días</a>
+        <a class="button button-gold" href="#recursos">Ver recomendados</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Disciplina · Mentalidad · Acción</span>
+          <h1>Tu vida cambia cuando cambias <span>lo que haces cada día.</span></h1>
+          <p>Descubre libros y herramientas seleccionadas para fortalecer tus hábitos, dominar tu enfoque y avanzar con intención.</p>
+
+          <div class="hero-actions">
+            <a class="button button-gold" href="#recursos">Explorar recursos</a>
+            <a class="button button-outline" href="#manifiesto">Conocer la filosofía</a>
+          </div>
+
+          <div class="proof">
+            <span>Recursos prácticos</span>
+            <span>Selección con propósito</span>
+            <span>Para crecimiento real</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars">
+      <div class="container">
+        <div class="pillar-grid">
+          <article class="pillar">
+            <div class="pillar-number">01</div>
+            <h3>Mentalidad</h3>
+            <p>Aprende a cuestionar creencias, ampliar tu visión y tomar mejores decisiones.</p>
+          </article>
+          <article class="pillar">
+            <div class="pillar-number">02</div>
+            <h3>Disciplina</h3>
+            <p>Construye sistemas que te permitan avanzar incluso cuando la motivación desaparece.</p>
+          </article>
+          <article class="pillar">
+            <div class="pillar-number">03</div>
+            <h3>Acción</h3>
+            <p>Convierte conocimiento en resultados concretos mediante pasos pequeños y consistentes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="recursos">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-kicker">Recursos recomendados</span>
+          <h2>Herramientas para elevar tu nivel</h2>
+          <p>No se trata de consumir más contenido. Se trata de elegir recursos que te ayuden a pensar mejor, actuar con claridad y construir una vida con intención.</p>
+        </header>
+
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="libros">Libros</button>
+          <button class="filter-btn" data-filter="habitos">Hábitos</button>
+          <button class="filter-btn" data-filter="productividad">Productividad</button>
+          <button class="filter-btn" data-filter="lectura">Lectura</button>
+        </div>
+
+        <div class="product-grid">
+
+          <article class="product-card" data-category="libros">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=900&q=82" alt="Libro sobre construcción de hábitos" loading="lazy">
+              <span class="badge">Primera lectura</span>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Hábitos y disciplina</span>
+              <h3>Hábitos Atómicos</h3>
+              <p>Una guía práctica para construir buenos hábitos, eliminar los que te frenan y mejorar poco a poco.</p>
+              <ul class="features">
+                <li>Sistemas antes que motivación</li>
+                <li>Mejora progresiva</li>
+                <li>Aplicación inmediata</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="habitos-atomicos" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="libros">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=900&q=82" alt="Libro de mentalidad financiera" loading="lazy">
+              <span class="badge">Mentalidad</span>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Dinero y decisiones</span>
+              <h3>La Psicología del Dinero</h3>
+              <p>Comprende cómo nuestras emociones, experiencias y decisiones influyen en la forma de manejar el dinero.</p>
+              <ul class="features">
+                <li>Decisiones financieras</li>
+                <li>Visión de largo plazo</li>
+                <li>Comportamiento humano</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="psicologia-dinero" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="libros">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=82" alt="Libro de propósito y sentido de vida" loading="lazy">
+              <span class="badge">Profundidad</span>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Propósito</span>
+              <h3>El Hombre en Busca de Sentido</h3>
+              <p>Una obra poderosa sobre resiliencia, propósito y la capacidad humana de encontrar sentido incluso en la adversidad.</p>
+              <ul class="features">
+                <li>Resiliencia</li>
+                <li>Propósito personal</li>
+                <li>Perspectiva de vida</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="sentido" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="productividad">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=82" alt="Agenda para productividad personal" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Productividad</span>
+              <h3>Agenda de enfoque diario</h3>
+              <p>Planifica tus prioridades, evita la dispersión y convierte objetivos grandes en acciones concretas.</p>
+              <ul class="features">
+                <li>Metas semanales</li>
+                <li>Prioridades diarias</li>
+                <li>Seguimiento de progreso</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="agenda" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="habitos">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=82" alt="Diario para seguimiento de hábitos" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Hábitos</span>
+              <h3>Diario de hábitos</h3>
+              <p>Registra avances, identifica patrones y mantén visible tu compromiso con la persona que quieres construir.</p>
+              <ul class="features">
+                <li>Seguimiento visual</li>
+                <li>Reflexión diaria</li>
+                <li>Constancia medible</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="diario" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="productividad">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=82" alt="Temporizador para técnica Pomodoro" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Enfoque</span>
+              <h3>Temporizador Pomodoro</h3>
+              <p>Trabaja en bloques definidos, reduce distracciones y protege tu atención durante tareas importantes.</p>
+              <ul class="features">
+                <li>Sesiones de enfoque</li>
+                <li>Pausas estructuradas</li>
+                <li>Menor dependencia del celular</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="pomodoro" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="lectura">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=82" alt="Lámpara para lectura nocturna" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Lectura</span>
+              <h3>Lámpara de lectura</h3>
+              <p>Crea un espacio cómodo para leer por la noche sin depender de la iluminación general de la habitación.</p>
+              <ul class="features">
+                <li>Luz dirigida</li>
+                <li>Portátil</li>
+                <li>Ideal para lectura nocturna</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="lampara" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="lectura">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1592496001020-d31bd830651f?auto=format&fit=crop&w=900&q=82" alt="Soporte o atril para libros" loading="lazy">
+            </div>
+            <div class="product-body">
+              <span class="product-category">Lectura</span>
+              <h3>Atril para libros</h3>
+              <p>Lee con mejor postura, mantén tus manos libres y convierte tu espacio en un entorno más cómodo.</p>
+              <ul class="features">
+                <li>Mejor postura</li>
+                <li>Ángulo ajustable</li>
+                <li>Útil para estudiar</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="atril" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="lectura">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=900&q=82" alt="Lector electrónico para libros digitales" loading="lazy">
+              <span class="badge">Premium</span>
+            </div>
+            <div class="product-body">
+              <span class="product-category">Lectura digital</span>
+              <h3>Lector electrónico</h3>
+              <p>Lleva una biblioteca completa contigo y elimina fricciones para mantener el hábito de leer todos los días.</p>
+              <ul class="features">
+                <li>Miles de libros</li>
+                <li>Pantalla cómoda</li>
+                <li>Lectura portátil</li>
+              </ul>
+              <a class="button button-gold affiliate-link" data-product="lector" href="#" target="_blank" rel="sponsored noopener">Ver en Mercado Libre</a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="affiliate-note">
+          Algunos enlaces son de afiliado. 13 Minutos podría recibir una comisión si realizas una compra, sin costo adicional para ti. Precios, disponibilidad, vendedores, envíos y garantías pertenecen a Mercado Libre y pueden cambiar.
+        </p>
+      </div>
+    </section>
+
+    <section class="manifesto" id="manifiesto">
+      <div class="container manifesto-layout">
+        <div class="manifesto-box">
+          <span class="section-kicker">Manifiesto 13 Minutos</span>
+          <h2>No necesitas cambiar tu vida en un día.</h2>
+          <p>Necesitas demostrarte, cada día, que puedes cumplir una promesa pequeña. Trece minutos de lectura. Trece minutos de enfoque. Trece minutos para avanzar cuando sería más fácil posponer.</p>
+          <p>La transformación real no suele ser espectacular. Es silenciosa, repetitiva y acumulativa.</p>
+        </div>
+
+        <div class="quote">
+          “La disciplina es el puente entre quien eres hoy y quien decides convertirte.”
+        </div>
+      </div>
+    </section>
+
+    <section class="challenge" id="reto">
+      <div class="container">
+        <div class="challenge-box">
+          <div>
+            <span class="section-kicker" style="color:white">Recurso gratuito</span>
+            <h2>Únete al reto de 13 días</h2>
+            <p>Recibe una acción breve cada día para trabajar disciplina, enfoque, lectura y claridad personal.</p>
+          </div>
+
+          <div>
+            <form class="email-form" id="emailForm">
+              <input type="email" id="email" placeholder="Tu correo electrónico" required aria-label="Correo electrónico">
+              <button class="button button-gold" type="submit">Unirme al reto</button>
+            </form>
+            <div class="form-message" id="formMessage" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-kicker">Preguntas frecuentes</span>
+          <h2>Elige con claridad</h2>
+          <p>13 Minutos recomienda recursos, pero no vende ni envía directamente los productos.</p>
+        </header>
+
+        <div class="faq-grid">
+          <details>
+            <summary>¿13 Minutos vende estos productos?</summary>
+            <p>No. Los botones te llevan a Mercado Libre, donde podrás revisar vendedor, precio, envío, garantía y condiciones.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se seleccionan las recomendaciones?</summary>
+            <p>Priorizamos recursos alineados con hábitos, disciplina, productividad, lectura y crecimiento personal.</p>
+          </details>
+          <details>
+            <summary>¿Los precios pueden cambiar?</summary>
+            <p>Sí. Los precios y la disponibilidad dependen de Mercado Libre y de cada vendedor.</p>
+          </details>
+          <details>
+            <summary>¿13 Minutos recibe una comisión?</summary>
+            <p>Algunos enlaces pueden generar una comisión de afiliado sin aumentar el precio para el comprador.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container">
+        <div class="cta-box">
+          <span class="section-kicker">Empieza hoy</span>
+          <h2>Tu siguiente nivel comienza con una decisión.</h2>
+          <p>Elige un recurso, dedica trece minutos y conviértelo en una práctica diaria. El resultado llegará después de la repetición.</p>
+          <a class="button button-red" href="#recursos">Elegir mi primer recurso</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#inicio">
+            <span class="brand-mark">13</span>
+            <span>13 Minutos</span>
+          </a>
+          <p>Contenido y recursos para construir disciplina, fortalecer tu mentalidad y avanzar con intención.</p>
+        </div>
+
+        <div>
+          <h3>Explorar</h3>
+          <a href="#recursos">Recursos</a>
+          <a href="#manifiesto">Manifiesto</a>
+          <a href="#reto">Reto 13 días</a>
+        </div>
+
+        <div>
+          <h3>Información</h3>
+          <a href="#" onclick="alert('Agrega aquí tu aviso de privacidad.'); return false;">Aviso de privacidad</a>
+          <a href="#" onclick="alert('Agrega aquí tus términos de uso.'); return false;">Términos</a>
+          <a href="#preguntas">Afiliación</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © <span id="year"></span> 13 Minutos. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /*
+      PEGA AQUÍ TUS ENLACES DE AFILIADO DE MERCADO LIBRE
+    */
+    const affiliateLinks = {
+      "habitos-atomicos": "#",
+      "psicologia-dinero": "#",
+      "sentido": "#",
+      "agenda": "#",
+      "diario": "#",
+      "pomodoro": "#",
+      "lampara": "#",
+      "atril": "#",
+      "lector": "#"
+    };
+
+    document.querySelectorAll(".affiliate-link").forEach(link => {
+      const url = affiliateLinks[link.dataset.product];
+
+      if (url && url !== "#") {
+        link.href = url;
+      } else {
+        link.addEventListener("click", event => {
+          event.preventDefault();
+          alert("Falta agregar el enlace de afiliado para este producto. Edita el objeto affiliateLinks al final de index.html.");
+        });
+      }
+    });
+
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const productCards = document.querySelectorAll(".product-card");
+
+    filterButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
+
+        productCards.forEach(card => {
+          card.classList.toggle("hidden", filter !== "all" && card.dataset.category !== filter);
+        });
+      });
+    });
+
+    const form = document.getElementById("emailForm");
+    const message = document.getElementById("formMessage");
+
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      message.textContent = "Formulario de demostración: conéctalo con Tally, Brevo o Mailchimp.";
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
